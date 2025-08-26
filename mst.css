@@ -1,0 +1,47 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+}
+.huree {
+  width: 100%;
+  height: 100px;
+  background: color #f5f5f7;
+  justify-content: space-around;
+  display: flex;
+}
+.huree button {
+  color: black;
+  font-size: 15px;
+  display: flex;
+  font-weight: 400;
+  align-items: center;
+  z-index: -1;
+  background-color: transparent;
+  cursor: pointer;
+  border: none;
+}
+.navbar {
+  display: flex;
+  width: 100vw;
+  height: 50px;
+  justify-content: center;
+  background-color: #25c791;
+  align-items: center;
+  gap: 50px;
+}
+.navbar::-webkit-scrollbar {
+  display: none;
+}
+.navbar button {
+  font-size: 15px;
+  font-weight: 800;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+.navbar:hover .navbar button {
+  text-shadow: 1px rgb(red, green, blue);
+}
